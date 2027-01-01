@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://chronos-backend-vn3z.onrender.com/api/$1"
+    }
+  ]
+}
